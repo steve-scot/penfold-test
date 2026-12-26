@@ -1,0 +1,2 @@
+This site is published with penfold deploy, which replaces and deletes files here to match the site it builds.
+Penfold leaves this file to know it has published here before.
